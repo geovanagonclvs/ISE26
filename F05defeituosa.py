@@ -1,18 +1,35 @@
-def ordernar_lista_numerica(numero_um, numero_dois, numero_tres, numero_quatro):
+def ordernar_lista_numerica_teste1(numero_um, numero_dois, numero_tres, numero_quatro):
 
-    lista = []
+    lista = [numero_um, numero_dois, numero_tres, numero_quatro]
    
-
-    lista.append(numero_um)
-    lista.append(numero_dois)
-    lista.append(numero_tres)
-    lista.append(numero_quatro)
-
-
-    tamanho_lista = len(lista)
+    nova_lista = len(lista)
          
-    print(tamanho_lista)
+    print(nova_lista)
 
 
-ordernar_lista_numerica(2, 3, 4, 5)
+ordernar_lista_numerica_teste1(2, 3, 4, 5)
+
+def ordenar_lista_numerica_teste2(numero_um, numero_dois, numero_tres, numero_quatro):
+
+    lista = [numero_um, numero_dois, numero_tres, numero_quatro]
+
+    nova_lista = list(set(lista))
+
+    print(nova_lista)
+
+ordenar_lista_numerica_teste2(2, 3, 4, 5)
+
+def ordenar_lista_numerica_teste3(numero_um, numero_dois, numero_tres, numero_quatro):
+
+    lista = [numero_um, numero_dois, numero_tres, numero_quatro]
+
+    lista.sort(reverse=True)
+
+    print(lista)
+
+ordenar_lista_numerica_teste3(2, 3, 4, 5)
+
+
+
+
 
