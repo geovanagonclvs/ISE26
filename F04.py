@@ -8,7 +8,7 @@ def normalizacao_min_max(valor, valor_min, valor_max):
     print(normalizacao)
 
 
-normalizacao_min_max(5, 0, 10)
+
 
 
 

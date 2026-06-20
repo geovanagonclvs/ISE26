@@ -1,6 +1,5 @@
 def remover_duplicatas(numero_um, numero_dois, numero_tres, numero_quatro):
 
-    condicao = 1
 
     lista = []
 

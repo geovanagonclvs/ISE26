@@ -4,7 +4,7 @@ def converter_e_validar_data(data_agora):
     
     print(f"\nA data de hoje no formato do brasil é: {data_agora}  ")
 
-    print("\nConvertendo para o formato DD/MM/YYYYY...\n")
+    print("\nConvertendo para o formato YYYY/MM/DD...\n")
     
     data_padrao = datetime.strptime(data_agora,"%d/%m/%Y")
 
