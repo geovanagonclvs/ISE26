@@ -32,4 +32,3 @@ ordenar_lista_numerica_teste3(2, 3, 4, 5)
 
 
 
-

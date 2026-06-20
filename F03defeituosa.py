@@ -40,7 +40,3 @@ def remover_duplicatas_teste3(numero_um, numero_dois, numero_tres, numero_quatro
 
 remover_duplicatas_teste3(1, 1, 2, 3)
 
-
-
-
-

@@ -54,31 +54,3 @@ def converter_e_validar_data_teste4(data_agora):
 
 converter_e_validar_data_teste4("18/06/2026")
 
-    
-
-
-
-
-
-    
-   
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
-
-

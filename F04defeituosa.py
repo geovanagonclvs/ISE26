@@ -14,23 +14,3 @@ def normalizacao_min_max_teste2(valor, valor_min, valor_max):
 
 normalizacao_min_max_teste2(2, 4, 5)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
